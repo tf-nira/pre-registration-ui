@@ -1,0 +1,9 @@
+{
+  "/preregistration": {
+    "target": "https://api-internal.niraqa1.idencode.link",
+    "secure": false,
+    "changeOrigin": true,
+    "cookieDomainRewrite": "",
+    "logLevel": "debug"
+  }
+}

@@ -1,4 +1,4 @@
 {
-  "BASE_URL": "https://api-internal.niradev.idencode.link/",
+  "BASE_URL": "/",
   "PRE_REG_URL": "preregistration/v1/"
 }
