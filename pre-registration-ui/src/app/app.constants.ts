@@ -408,7 +408,14 @@ export const PERSONAL_INFORMATION = "Personal Information";
 export const REMOVING_NAME = "Removing a name";
 
 export const secondaryNationality = 'secondaryNationality';
+
 export const primaryNationality = 'primaryNationality';
+
+export const UGA_EXEMPT_COUNTRY_FIELDS = [
+  'citizenshipOrNationality',
+  primaryNationality,
+  secondaryNationality
+];
 
 export const SERVICE_TYPES = {
   NEW: 'New Registration',
