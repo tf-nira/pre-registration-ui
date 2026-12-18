@@ -2354,9 +2354,11 @@ familyRoles = [
                         typeof item.code === 'string' && item.code.startsWith('ALIEN')
                       );
                     }
+                    const fieldValues = field.subType === "countries" && !appConstants.UGA_EXEMPT_COUNTRY_FIELDS.includes(field.id) &&
+                      Array.isArray(res.fieldVal) ? res.fieldVal.filter(item => item.code !== "UGA") : res.fieldVal;
                     this.populateSelectOptsDataArr(
                       field.id,
-                      res["fieldVal"],
+                      fieldValues,
                       res["langCode"]
                     );
                   }
