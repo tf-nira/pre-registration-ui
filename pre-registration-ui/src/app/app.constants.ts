@@ -395,7 +395,14 @@ export const CITIZEN = "CITIZEN";
 export const SELECTED_SERVICE_TYPE = "SELECTED_SERVICE_TYPE";
 
 export const secondaryNationality = 'secondaryNationality';
+
 export const primaryNationality = 'primaryNationality';
+
+export const UGA_EXEMPT_COUNTRY_FIELDS = [
+  'citizenshipOrNationality',
+  primaryNationality,
+  secondaryNationality
+];
 
 export const SERVICE_TYPES = {
   NEW: 'New Registration',
